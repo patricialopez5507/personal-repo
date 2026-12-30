@@ -1,2 +1,2 @@
 # personal-repo
-Projects
+My portfolio of projects
