@@ -1,0 +1,24 @@
+10 HTML tags :
+div
+p
+h1
+h2
+h3
+button
+a
+img
+footer
+nav
+ul
+li
+
+5 CSS properties:
+width
+background
+margin
+text-align
+display
+
+JavaScript implementation: I used it for a dark mode
+
+Bootstrap implementation: header, hero, features, carousel

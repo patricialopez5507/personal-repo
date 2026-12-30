@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+        <title>My Webpage</title>
+    </head>
+    <body>
+        <div class="container">
+            <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+                <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+                    <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+                        <use xlink:href="#bootstrap"></use>
+                    </svg>
+                    <span class="fs-4">Patricia</span> </a>
+                <ul class="nav nav-pills">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active" aria-current="page">Home</a></li>
+                    <li class="nav-item">
+                        <a href="./about.html" class="nav-link">About me</a></li>
+                    <li class="nav-item">
+                        <a href="./portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li class="nav-item">
+                        <a href="./contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button onclick= "darkness()">🌙</button>
+            </header>
+        </div>
+
+        <main>
+            <section>
+                <div class="container col-xxl-8 px-4 py-5">
+                    <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+                        <div class="col-10 col-sm-8 col-lg-6">
+                            <img
+                                src="./Imagen/20261030_112619.jpg"
+                                class="d-block mx-lg-auto img-fluid circle-photo"
+                                alt="Retrato"
+                                width = "500"
+                                height = "400"
+                                loading="lazy">
+                        </div>
+                        <div class="col-lg-6">
+                            <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Hello! I am Patricia Lopez</h1>
+                            <p class="lead"> a Physics student and a self-taught programmer. I love understanding
+                                how things work — from the laws of the universe to the logic behind code.
+                                This is where I share a bit about myself, what I'm building, and how to reach me.</p>
+                            <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                                <a href="./about.html" class="btn btn-primary btn-lg px-4">Read more about me</a>
+                            </div> </div> </div> </div>
+                <div class="container px-4 py-5" id="featured-3">
+                    <h2 class="pb-2 border-bottom">Tech Stack</h2>
+                    <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+                        <div class="feature col">
+                            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                                <img src= "./Imagen/python.jpg" alt="Python" width="45" height="45"> </div>
+                            <h3 class="fs-2 text-body-emphasis">Python</h3>
+                            <p>My first language. I use it for logic, scripts, and small projects.</p> </div>
+                        <div class="feature col">
+                            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                                <img src= "./Imagen/latex.jpg" alt="Latex" width="45" height="45"> </div>
+                            <h3 class="fs-2 text-body-emphasis">LaTeX</h3>
+                            <p>My tool for giving academic documents a professional look,
+                                especially those with mathematical formulas.</p>
+                        </div>
+                        <div class="feature col">
+                            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3">
+                                <img src= "./Imagen/C.png" alt="C/C++" width="60" height="45"> </div>
+                            <h3 class="fs-2 text-body-emphasis">C/C++</h3>
+                            <p>I use them to understand how programs work at a low level:
+                                memory, pointers, and data structures.</p> </div> </div> </div>
+            </section>
+        </main>
+
+        <footer>
+            Copyright &#169; Patricia. 2026
+        </footer>
+        <script>
+            function darkness() {
+                var element = document.body;
+                element.classList.toggle("dark-mode");
+            }
+        </script>
+
+
+    </body>
+</html>
