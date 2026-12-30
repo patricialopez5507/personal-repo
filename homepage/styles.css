@@ -1,0 +1,35 @@
+body {
+    width: 80%;
+    background: lightyellow;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+}
+
+
+nav>ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav>ul>li>a {
+    text-decoration: none;
+}
+
+.circle-photo {
+    border-radius: 50%;
+}
+
+footer {
+    text-align: center;
+}
+
+.dark-mode {
+  background-color: black;
+  color: white;
+}
