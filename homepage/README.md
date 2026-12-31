@@ -1,8 +1,6 @@
 # Homepage — Sitio Personal
 
-Sitio web multi-página responsive construido con HTML, CSS, JavaScript y Bootstrap.
-
-[Enlace en vivo aquí] (si lo has desplegado)
+Sitio web personal multi-página responsive construido con HTML, CSS, JavaScript y Bootstrap.
 
 ## Estructura del sitio
 - `index.html` — Página principal
